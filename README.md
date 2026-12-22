@@ -1,4 +1,14 @@
-# Formal Language LLM Recognition Experiment
+# Can LLMs Count? Regular-Language Recognition Under Modular Conditions
+
+> 📄 **Published:** N. Lichovski, M. Mihova. *Large Language Models and Regular Languages: Recognizing Language Membership Under Modular Conditions.* Matematichki Bilten 50(2), 2026, pp. 1–14. [Paper](https://bilten.smm.org.mk/index.php/bilten/article/view/2003)
+
+## Key results
+| Model | Accuracy (3,000 words) |
+|---|---|
+| ChatGPT (GPT-4o mini) | 81.13% |
+| Gemini 3.5 Flash | 69.60% |
+
+Accuracy drops as words get longer and contain more `b`s. The two models fail differently: ChatGPT shows a consistent false-negative bias, while Gemini is highly sensitive to how the `b`s are clustered within a word. Current LLMs approximate formal counting rather than execute it reliably.
 
 ## Languages Tested
 - L1: { w ∈ {a,b,c}* | #b(w) ≡ 0 (mod 3) }
